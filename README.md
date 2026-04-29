@@ -25,7 +25,7 @@ This repository works like a reference guide for the following concepts that I l
 5.  **Tests (Misc):** A "playground page" containing Work Schedule tables, Lovecraftian creatures lists and even a complete registration form.
 
 ## 🛠️ Tools
-* [VS Code](https://code.visualstudio.com/) - My main Code Editor
+* [**VS Code**](https://code.visualstudio.com/) - My main Code Editor
 * **HTML5** - The markup language used in this project.
 * **Chromium-based browser** - For primary testing.
 * **Firefox-based browser** - For cross-browser compatibility checks.
