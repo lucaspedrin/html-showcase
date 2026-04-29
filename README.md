@@ -4,11 +4,11 @@ This project showcases my first steps in web development. The main goal here isn
 
 > “Talk is cheap. Show me the code.” - Linus Torvalds
 
-⚠️ *Note: This is a **legacy project** created during my first weeks of learning web development. It serves as a **personal archive** of my progress and a **fundamental study** of HTML structure before I moved on to CSS and modern styling.
+⚠️ **Note**: This is a **legacy project** created during my first weeks of learning web development. It serves as a **personal archive** of my progress and a fundamental study of HTML structure before I moved on to CSS and modern styling.
 
 ## 📝 About the Project
 
-This repository works like a reference guide for the following concepts that I learned through the **BroCode** HTML course:
+This repository works like a reference guide for the following concepts that I learned through the *BroCode* HTML course:
 
 * **Semantic Structure:** Using tags like `<header>`, `<main>`, `<footer>` and `<section>`.
 * **Native Media:** Implementing audio and video players without the need for external plugins.
@@ -26,9 +26,9 @@ This repository works like a reference guide for the following concepts that I l
 
 ## 🛠️ Tools
 * [VS Code](https://code.visualstudio.com/) - My main Code Editor
-* HTML5 - Markup language used in this project.
-* Chromium-based browser - For primary testing.
-* Firefox-based browser - For cross-browser compatibility checks.
+* **HTML5** - The markup language used in this project.
+* **Chromium-based browser** - For primary testing.
+* **Firefox-based browser** - For cross-browser compatibility checks.
 
 ## 🧑‍💻 Instructions
 
